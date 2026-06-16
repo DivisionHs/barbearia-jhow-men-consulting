@@ -7,7 +7,7 @@
 ![DAX](https://img.shields.io/badge/DAX-005FA4?style=for-the-badge)
 
 <p align="center">
-  <img src="assets/dashboard_view.jpg" alt="Visão Geral do Dashboard" width="100%">
+  <img src="assets/dashboard_view.png" alt="Visão Geral do Dashboard" width="100%">
 </p>
 
 Solução de Business Intelligence e Inteligência Comercial desenvolvida para a **Barbearia Jhow Men**. O projeto transforma dados brutos de agendamentos e cadastros em um dashboard executivo focado no diagnóstico de ociosidade operacional, análise de faturamento por turnos/profissionais e segmentação de clientes para estratégias ativas de retenção (CRM).
