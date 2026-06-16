@@ -1,0 +1,3 @@
+# Bloquear arquivos temporários que o Power BI cria sozinho
+*.tmp
+*.ini
