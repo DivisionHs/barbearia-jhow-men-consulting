@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1100 310" width="1100" height="310" role="img" aria-label="Pipeline da Barbearia Jhow Men: do app ao painel de CRM">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0A0B1E"/><stop offset="1" stop-color="#171A3A"/></linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#8B6DFF"/><stop offset="1" stop-color="#22D8E8"/></linearGradient>
+    <marker id="seta" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#8B6DFF"/></marker>
+  </defs>
+  <rect width="1100" height="310" rx="16" fill="url(#bg)"/>
+  <rect x="0.75" y="0.75" width="1098.5" height="308.5" rx="15.5" fill="none" stroke="#2A2C4D" stroke-width="1.5"/>
+  <text x="550.0" y="40" text-anchor="middle" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="13" letter-spacing="4" fill="#8B6DFF" font-weight="600">JHOW MEN  ·  PIPELINE E CAMADAS</text>
+  <rect x="30" y="80" width="150" height="130" rx="12" fill="#14152B" stroke="#8B6DFF" stroke-width="2"/>
+  <text x="105.0" y="110" text-anchor="middle" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="15" font-weight="700" fill="#F4F5FA">Corte+</text>
+  <text x="105.0" y="134" text-anchor="middle" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="11.5" fill="#9AA0BA">Web App de agendamento</text>
+  <text x="105.0" y="151" text-anchor="middle" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="11.5" fill="#9AA0BA">atendimentos e cadastros</text>
+  <rect x="204" y="80" width="150" height="130" rx="12" fill="#14152B" stroke="#22D8E8" stroke-width="2"/>
+  <text x="279.0" y="110" text-anchor="middle" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="15" font-weight="700" fill="#22D8E8">Anonimização</text>
+  <text x="279.0" y="134" text-anchor="middle" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="11.5" fill="#9AA0BA">Python (Pandas e NumPy)</text>
+  <text x="279.0" y="151" text-anchor="middle" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="11.5" fill="#9AA0BA">hash MD5 nos contatos</text>
+  <text x="279.0" y="168" text-anchor="middle" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="11.5" fill="#9AA0BA">Cliente 1, Cliente 2...</text>
+  <rect x="378" y="80" width="150" height="130" rx="12" fill="#14152B" stroke="#D5DBEA" stroke-width="2"/>
+  <text x="453.0" y="110" text-anchor="middle" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="15" font-weight="700" fill="#D5DBEA">CSV mascarados</text>
+  <text x="453.0" y="134" text-anchor="middle" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="11.5" fill="#9AA0BA">data/</text>
+  <text x="453.0" y="151" text-anchor="middle" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="11.5" fill="#9AA0BA">sem dado sensível</text>
+  <text x="453.0" y="168" text-anchor="middle" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="11.5" fill="#9AA0BA">.gitignore protege o resto</text>
+  <rect x="552" y="80" width="150" height="130" rx="12" fill="#14152B" stroke="#E0A064" stroke-width="2"/>
+  <text x="627.0" y="110" text-anchor="middle" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="15" font-weight="700" fill="#E0A064">Power Query</text>
+  <text x="627.0" y="134" text-anchor="middle" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="11.5" fill="#9AA0BA">tipagem e padronização</text>
+  <text x="627.0" y="151" text-anchor="middle" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="11.5" fill="#9AA0BA">turnos e hora cheia</text>
+  <text x="627.0" y="168" text-anchor="middle" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="11.5" fill="#9AA0BA">saneamento de status</text>
+  <rect x="726" y="80" width="150" height="130" rx="12" fill="#14152B" stroke="#F2B84B" stroke-width="2"/>
+  <text x="801.0" y="110" text-anchor="middle" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="15" font-weight="700" fill="#F2B84B">Modelo estrela</text>
+  <text x="801.0" y="134" text-anchor="middle" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="11.5" fill="#9AA0BA">fato de atendimentos</text>
+  <text x="801.0" y="151" text-anchor="middle" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="11.5" fill="#9AA0BA">dCalendario e serviços</text>
+  <text x="801.0" y="168" text-anchor="middle" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="11.5" fill="#9AA0BA">DAX de regras de negócio</text>
+  <rect x="900" y="80" width="150" height="130" rx="12" fill="#14152B" stroke="#8B6DFF" stroke-width="2"/>
+  <text x="975.0" y="110" text-anchor="middle" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="15" font-weight="700" fill="#F4F5FA">Dashboard</text>
+  <text x="975.0" y="134" text-anchor="middle" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="11.5" fill="#9AA0BA">financeiro</text>
+  <text x="975.0" y="151" text-anchor="middle" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="11.5" fill="#9AA0BA">capacidade ociosa</text>
+  <text x="975.0" y="168" text-anchor="middle" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="11.5" fill="#9AA0BA">retenção (CRM)</text>
+  <path d="M182 145.0 L200 145.0" stroke="#5D45E0" stroke-width="2.2" fill="none" marker-end="url(#seta)"/>
+  <circle r="4.2" fill="#22D8E8"><animateMotion dur="2.4s" begin="0.0s" repeatCount="indefinite" path="M182 145.0 L200 145.0"/><animate attributeName="opacity" values="0;1;1;0" keyTimes="0;0.1;0.85;1" dur="2.4s" begin="0.0s" repeatCount="indefinite"/></circle>
+  <path d="M356 145.0 L374 145.0" stroke="#5D45E0" stroke-width="2.2" fill="none" marker-end="url(#seta)"/>
+  <circle r="4.2" fill="#FF4FB8"><animateMotion dur="2.4s" begin="0.5s" repeatCount="indefinite" path="M356 145.0 L374 145.0"/><animate attributeName="opacity" values="0;1;1;0" keyTimes="0;0.1;0.85;1" dur="2.4s" begin="0.5s" repeatCount="indefinite"/></circle>
+  <path d="M530 145.0 L548 145.0" stroke="#5D45E0" stroke-width="2.2" fill="none" marker-end="url(#seta)"/>
+  <circle r="4.2" fill="#22D8E8"><animateMotion dur="2.4s" begin="1.0s" repeatCount="indefinite" path="M530 145.0 L548 145.0"/><animate attributeName="opacity" values="0;1;1;0" keyTimes="0;0.1;0.85;1" dur="2.4s" begin="1.0s" repeatCount="indefinite"/></circle>
+  <path d="M704 145.0 L722 145.0" stroke="#5D45E0" stroke-width="2.2" fill="none" marker-end="url(#seta)"/>
+  <circle r="4.2" fill="#FF4FB8"><animateMotion dur="2.4s" begin="1.5s" repeatCount="indefinite" path="M704 145.0 L722 145.0"/><animate attributeName="opacity" values="0;1;1;0" keyTimes="0;0.1;0.85;1" dur="2.4s" begin="1.5s" repeatCount="indefinite"/></circle>
+  <path d="M878 145.0 L896 145.0" stroke="#5D45E0" stroke-width="2.2" fill="none" marker-end="url(#seta)"/>
+  <circle r="4.2" fill="#22D8E8"><animateMotion dur="2.4s" begin="2.0s" repeatCount="indefinite" path="M878 145.0 L896 145.0"/><animate attributeName="opacity" values="0;1;1;0" keyTimes="0;0.1;0.85;1" dur="2.4s" begin="2.0s" repeatCount="indefinite"/></circle>
+  <rect x="252" y="244" width="129" height="28" rx="14" fill="#14152B" stroke="#3A2F7A"/><text x="317" y="263" text-anchor="middle" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="12" font-weight="600" fill="#F4F5FA">Régua de churn</text>
+  <rect x="391" y="244" width="172" height="28" rx="14" fill="#14152B" stroke="#3A2F7A"/><text x="477" y="263" text-anchor="middle" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="12" font-weight="600" fill="#F4F5FA">Capacidade por turno</text>
+  <rect x="573" y="244" width="150" height="28" rx="14" fill="#14152B" stroke="#3A2F7A"/><text x="648" y="263" text-anchor="middle" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="12" font-weight="600" fill="#F4F5FA">Contato unificado</text>
+  <rect x="733" y="244" width="114" height="28" rx="14" fill="#14152B" stroke="#3A2F7A"/><text x="791" y="263" text-anchor="middle" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="12" font-weight="600" fill="#F4F5FA">Dias de pico</text>
+</svg>

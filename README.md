@@ -1,18 +1,121 @@
-# Barbearia Jhow Men - Business Intelligence & CRM Strategy 💈📊
+<div align="center">
 
-![Power BI](https://img.shields.io/badge/Power_BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black)
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![Pandas](https://img.shields.io/badge/pandas-%23150458.svg?style=for-the-badge&logo=pandas&logoColor=white)
-![M Language](https://img.shields.io/badge/Power_Query_M-2C5E7A?style=for-the-badge)
-![DAX](https://img.shields.io/badge/DAX-005FA4?style=for-the-badge)
+<img src="assets/banner.svg" alt="Barbearia Jhow Men: ociosidade, capacidade e retenção de clientes" width="100%">
+
+<br>
+
+![Power BI](https://img.shields.io/badge/Power_BI-F2C811?style=flat-square&logo=powerbi&logoColor=black) ![DAX](https://img.shields.io/badge/DAX-005FA4?style=flat-square&logo=microsoft&logoColor=white) ![Power Query](https://img.shields.io/badge/Power_Query_M-2C5E7A?style=flat-square&logo=microsoft&logoColor=white) ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white) ![Pandas](https://img.shields.io/badge/pandas-150458?style=flat-square&logo=pandas&logoColor=white)
+
+<br>
+
+<img src="assets/dashboard_view.png" alt="Visão geral do dashboard" width="100%">
+
+</div>
+
+> Solução de Business Intelligence e Inteligência Comercial desenvolvida para a **Barbearia Jhow Men**. Transforma dados brutos de agendamentos e cadastros em um dashboard executivo para diagnosticar a **ociosidade operacional**, analisar o faturamento por turnos e profissionais e segmentar clientes para ações de **retenção (CRM)**. Os dados vêm do ecossistema do Web App Corte+, passam por uma camada automatizada de anonimização em Python e por higienização e modelagem dimensional no Power BI.
+
+<table>
+<tr>
+<td width="33%" valign="top">
+
+**💈 Capacidade e ociosidade**
+
+Tempo produtivo real contra o disponível por turno, para achar horários e cadeiras ociosos.
+
+</td>
+<td width="33%" valign="top">
+
+**🔁 Retenção de clientes**
+
+Régua de churn e status de CRM a partir dos dias desde o último atendimento, para direcionar ações preventivas.
+
+</td>
+<td width="33%" valign="top">
+
+**🔐 Dados mascarados**
+
+Contatos protegidos por hash MD5 em formato inválido para telefonia, nomes sequenciais e `.gitignore` bloqueando bases sensíveis.
+
+</td>
+</tr>
+</table>
+
+## 📚 Índice
+
+- [🎯 Problema, solução e resultado](#-problema-solução-e-resultado)
+- [🏗️ Arquitetura e pilares do painel](#️-arquitetura-e-pilares-do-painel)
+- [📁 Estrutura do Repositório](#-estrutura-do-repositório)
+- [🐍 Geração de Dados & Engenharia Reversa (Python)](#-geração-de-dados--engenharia-reversa-python)
+- [🎯 Desafios do Negócio (User Questions)](#-desafios-do-negócio-user-questions)
+- [🔧 Engenharia de Dados & Tratamentos (Power Query)](#-engenharia-de-dados--tratamentos-power-query)
+- [📐 Modelagem de Dados (Data Architecture)](#-modelagem-de-dados-data-architecture)
+- [📅 Dimensão Temporal Estratégica (`dCalendario`)](#-dimensão-temporal-estratégica-dcalendario)
+- [🧠 Colunas Calculadas & Regras de Negócio (CRM Strategy)](#-colunas-calculadas--regras-de-negócio-crm-strategy)
+- [📈 Fórmulas DAX Implementadas (Business Rules)](#-fórmulas-dax-implementadas-business-rules)
+
+---
+
+## 🎯 Problema, solução e resultado
+
+<table>
+<tr>
+<td width="33%" valign="top">
+
+**🧩 O problema**
+
+Horários e cadeiras ociosos, clientes em risco de abandono, relação entre atendimentos concluídos e cancelados e o faturamento contra as metas, tudo sem uma visão única. Os cadastros ainda vinham incompletos (WhatsApp em branco em parte dos registros).
+
+</td>
+<td width="33%" valign="top">
+
+**🛠️ A solução**
+
+Anonimização em Python, higienização no Power Query, modelo em esquema estrela e regras em DAX: contato unificado por cliente, régua de churn e cálculo de tempo produtivo real contra o disponível.
+
+</td>
+<td width="33%" valign="top">
+
+**📈 O resultado**
+
+Um dashboard executivo com três pilares (financeiro, operacional e retenção) e listas prontas para ações de reengajamento dos clientes em risco.
+
+</td>
+</tr>
+</table>
+
+---
+
+## 🏗️ Arquitetura e pilares do painel
 
 <p align="center">
-  <img src="assets/dashboard_view.png" alt="Visão Geral do Dashboard" width="100%">
+  <img src="assets/pipeline-animado.svg" alt="Pipeline da Barbearia Jhow Men: do app Corte+ ao dashboard de CRM" width="100%">
 </p>
 
-Solução de Business Intelligence e Inteligência Comercial desenvolvida para a **Barbearia Jhow Men**. O projeto transforma dados brutos de agendamentos e cadastros em um dashboard executivo focado no diagnóstico de ociosidade operacional, análise de faturamento por turnos/profissionais e segmentação de clientes para estratégias ativas de retenção (CRM).
+<table>
+<tr>
+<td width="33%" valign="top">
 
-Os dados têm origem no ecossistema do Web App Corte+, passando por uma camada automatizada de anonimização em Python e uma esteira rigorosa de higienização e modelagem dimensional no Power BI.
+**💰 Financeiro e performance**
+
+Faturamento real contra as metas do período, ticket e relação entre atendimentos concluídos e cancelados.
+
+</td>
+<td width="33%" valign="top">
+
+**⏱️ Operacional e capacidade**
+
+Tempo produtivo real contra o disponível por turno e profissional, para localizar a ociosidade.
+
+</td>
+<td width="33%" valign="top">
+
+**🔁 Estratégico e retenção**
+
+Dias sem aparecer, status de CRM e listas acionáveis para ações preventivas de retenção.
+
+</td>
+</tr>
+</table>
 
 ---
 
@@ -45,7 +148,7 @@ O objetivo principal do painel foi capacitar a gestão com respostas imediatas s
 - **Performance Operacional:** Qual a relação entre a quantidade de agendamentos concluídos frente aos cancelados?
 - **Engenharia Financeira:** Como se comporta o faturamento real frente às metas estipuladas para o período?
 
-## 🛠️ Engenharia de Dados & Tratamentos (Power Query)
+## 🔧 Engenharia de Dados & Tratamentos (Power Query)
 
 Após a higienização criptográfica do Python, os dados limpos passam por uma esteira de transformações em linguagem M no Power Query para garantir o padrão corporativo de qualidade (Data Quality).
 
@@ -67,6 +170,10 @@ Após a higienização criptográfica do Python, os dados limpos passam por uma 
 - **Tipagem Correta:** Conversão de preços para Moeda e durações para Inteiro (`Int64.Type`).
 
 ## 📐 Modelagem de Dados (Data Architecture)
+
+<p align="center">
+  <img src="assets/modelo-estrela.svg" alt="Modelo estrela da Jhow Men: calendário, atendimentos e serviços" width="820">
+</p>
 
 O modelo foi desenhado seguindo a arquitetura clássica Star Schema (Esquema Estrela), otimizando a performance de filtragem cruzada e o armazenamento em memória (VertiPaQ).
 
